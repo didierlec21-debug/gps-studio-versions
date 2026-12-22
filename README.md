@@ -1,6 +1,11 @@
 # GPS STUDIO — téléchargement
 
-Logiciel gratuit de dessin GPS : il transforme un cœur, une étoile, un prénom… en vrai parcours sur les rues et les sentiers, prêt pour votre montre. Offert aux membres des Courailleurs de Saint-Jean-sur-Richelieu.
+**Tracez le Canada.** Un logiciel gratuit, pour Windows et Mac, sans compte ni publicité.
+
+- **Préparez vos sorties** sur la carte de tout le Canada, en 2D ou en 3D : montagne, vélo de montagne, bateau, ski, raquette, motoneige et quad, avec les sentiers, la météo et la sécurité.
+- **Courez un dessin** : un cœur, un prénom ou une photo devient un vrai parcours sur de vraies rues, prêt pour votre montre.
+
+Offert par D-L FLY 360, avec Les Courailleurs de Saint-Jean-sur-Richelieu.
 
 ## Télécharger
 
