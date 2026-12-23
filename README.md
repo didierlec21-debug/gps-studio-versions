@@ -23,6 +23,10 @@ Aucun compte GitHub n’est nécessaire : un clic sur le fichier lance le télé
 - Mac avec puce Apple (M1, M2, M3, M4…) : https://github.com/didierlec21-debug/gps-studio-versions/releases/latest/download/GPS-STUDIO-Mac-Apple.dmg
 - Mac avec processeur Intel : https://github.com/didierlec21-debug/gps-studio-versions/releases/latest/download/GPS-STUDIO-Mac-Intel.dmg
 
+**Sur votre téléphone** (iPhone, iPad, Android) : ouvrez ce lien sur le téléphone
+- https://didierlec21-debug.github.io/gps-studio/
+- iPhone et iPad : dans Safari, « Partager », puis « Sur l’écran d’accueil ». Android : dans Chrome, le menu, puis « Installer l’application ».
+
 Déjà installé ? GPS STUDIO vous propose lui-même ses mises à jour.
 
 Lien à partager : https://github.com/didierlec21-debug/gps-studio-versions/releases/latest
