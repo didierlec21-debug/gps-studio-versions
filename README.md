@@ -49,7 +49,7 @@ J'avance une version à la fois. Ce qui m'aide le plus, c'est vous : essayez GPS
 4. Tournez la carte en 3D autour d’une montagne.
 5. Passez du français à l’anglais avec la pastille FR | EN.
 
-Quelque chose accroche, ou il vous manque une option ? **[Dites-le-moi ici](https://github.com/didierlec21-debug/gps-studio-versions/issues/new/choose)**. Il faut un compte GitHub, qui est gratuit.
+Quelque chose accroche, ou il vous manque une option ? **[Dites-le-moi ici](https://github.com/didierlec21-debug/gps-studio-versions/issues/new/choose)**. Il faut un compte GitHub, qui est gratuit. Pas de compte ? Dans GPS STUDIO, ouvrez l’Aide, puis « Signaler un problème » : vous pouvez aussi écrire à la page Facebook.
 
 ### Rejoignez la communauté
 
@@ -62,7 +62,7 @@ Vous aimez GPS STUDIO ? Une étoile ⭐ en haut de cette page aide d’autres pe
 
 Cliquez sur le lien de votre appareil, en haut : le téléchargement commence. Quel Mac avez-vous ? Menu Pomme → « À propos de ce Mac ».
 
-- **Windows** : si « Windows a protégé votre ordinateur » s’affiche, cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
+- **Windows** : si « Windows a protégé votre ordinateur » s’affiche, cliquez sur « Informations complémentaires », puis « Exécuter quand même ». L’installation se fait en français ou en anglais, selon votre ordinateur.
 - **Mac** : glissez GPS STUDIO dans le dossier Applications, puis faites un clic droit → « Ouvrir » → « Ouvrir » (une seule fois). Sur macOS 15 ou plus récent : Réglages Système → Confidentialité et sécurité → « Ouvrir quand même ».
 - **Téléphone et tablette** : ouvrez le lien sur l’appareil. iPhone et iPad : dans Safari, « Partager », puis « Sur l’écran d’accueil ». Android : dans Chrome, le menu, puis « Installer l’application ».
 
@@ -111,7 +111,7 @@ I move forward one version at a time. What helps me most is you: try GPS STUDIO 
 4. Turn the 3D map around a mountain.
 5. Switch from French to English with the FR | EN button.
 
-Something not working, or an option you’d like to have? **[Tell me here](https://github.com/didierlec21-debug/gps-studio-versions/issues/new/choose)**. You need a GitHub account, which is free.
+Something not working, or an option you’d like to have? **[Tell me here](https://github.com/didierlec21-debug/gps-studio-versions/issues/new/choose)**. You need a GitHub account, which is free. No account? In GPS STUDIO, open Help, then “Report a problem”: you can also write to the Facebook page.
 
 ### Join the community
 
@@ -124,7 +124,7 @@ Do you like GPS STUDIO? A star ⭐ at the top of this page helps other people fi
 
 Click the link for your device at the top: the download starts. Which Mac do you have? Apple menu → “About This Mac”.
 
-- **Windows**: if “Windows protected your PC” appears, click “More info”, then “Run anyway”.
+- **Windows**: if “Windows protected your PC” appears, click “More info”, then “Run anyway”. The installer speaks English or French, depending on your computer.
 - **Mac**: drag GPS STUDIO to the Applications folder, then right-click → “Open” → “Open” (only once). On macOS 15 or later: System Settings → Privacy & Security → “Open Anyway”.
 - **Phone and tablet**: open the link on the device. iPhone and iPad: in Safari, tap “Share”, then “Add to Home Screen”. Android: in Chrome, open the menu, then “Install app”.
 

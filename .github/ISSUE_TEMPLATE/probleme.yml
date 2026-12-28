@@ -34,7 +34,7 @@ body:
     id: version
     attributes:
       label: "Version de GPS STUDIO, si vous la connaissez | GPS STUDIO version, if you know it"
-      placeholder: "0.21.0"
+      placeholder: "0.22.0"
   - type: textarea
     id: images
     attributes:
