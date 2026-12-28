@@ -1,0 +1,42 @@
+name: "Quelque chose ne marche pas | Something isn't working"
+description: "Racontez-moi ce qui s'est passé. | Tell me what happened."
+title: "[Problème | Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Écrivez en français ou en anglais. Tout ce qui est écrit ici est public : ne mettez ni votre adresse, ni votre numéro de téléphone.
+        Write in French or English. Everything here is public: leave out your address and phone number.
+  - type: textarea
+    id: probleme
+    attributes:
+      label: "Que s'est-il passé ? | What happened?"
+      placeholder: "J'ai touché « Démarrer », et… | I tapped “Start”, and…"
+    validations:
+      required: true
+  - type: dropdown
+    id: appareil
+    attributes:
+      label: "Votre appareil | Your device"
+      options:
+        - "Ordinateur Windows | Windows computer"
+        - "Mac"
+        - "iPhone"
+        - "iPad"
+        - "Téléphone Android | Android phone"
+        - "Tablette Android | Android tablet"
+        - "Montre ou GPS | Watch or GPS"
+        - "Autre | Other"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version de GPS STUDIO, si vous la connaissez | GPS STUDIO version, if you know it"
+      placeholder: "0.21.0"
+  - type: textarea
+    id: images
+    attributes:
+      label: "Une capture d'écran, si possible | A screenshot, if you can"
+      description: "Glissez l'image dans la case. Cachez votre maison et votre adresse. | Drop the picture in the box. Hide your home and your address."
